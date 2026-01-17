@@ -44,15 +44,11 @@ This project builds and compares multiple classification models to predict rainf
   - `scikit-learn` - Machine learning models
   - `jupyter` - Interactive development
 
-## 🧠 Machine Learning Models
+ Machine Learning Models
+The project implements and compares classification algorithms:
 
-The project implements and compares multiple classification algorithms:
-
-1. **Logistic Regression**
-2. **K-Nearest Neighbors (KNN)**
-3. **Decision Trees**
-4. **Support Vector Machine (SVM)**
-5. **Random Forest** (and other ensemble methods)
+Logistic Regression - Linear model for binary classification
+Random Forest - Ensemble learning method using multiple decision trees
 
 ## 📁 Project Structure
 
@@ -68,15 +64,13 @@ rainfall-prediction/
 
 ## 🚀 Getting Started
 
-### Prerequisites
-- Python 3.8 or higher
-- Jupyter Notebook or JupyterLab
+
 
 ### Installation
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/rainfall-prediction.git
+   git clone https://github.com/muhammadahsan3/rainfall-prediction.git
    cd rainfall-prediction
    ```
 
@@ -124,9 +118,6 @@ rainfall-prediction/
 | Model | Accuracy | Precision | Recall | F1-Score |
 |-------|----------|-----------|--------|----------|
 | Logistic Regression | XX% | XX% | XX% | XX% |
-| KNN | XX% | XX% | XX% | XX% |
-| Decision Tree | XX% | XX% | XX% | XX% |
-| SVM | XX% | XX% | XX% | XX% |
 | Random Forest | XX% | XX% | XX% | XX% |
 
 *Note: Fill in actual results after running the notebook*
@@ -166,8 +157,8 @@ This project is licensed under the MIT License.
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+- GitHub: [@muhammadahsan3](https://github.com/muhammadahsan3)
+- LinkedIn: [Your LinkedIn](https://linkedin.com/in/muhammad-ahsan-a3b738286)
 
 ## 🙏 Acknowledgments
 
